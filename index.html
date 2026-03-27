@@ -1,230 +1,341 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
     <title>PetShop Amigo Fiel</title>
 </head>
+
 <body>
 
-<header>
+    <header>
 
-<h1>PetShop Amigo Fiel</h1>
+        <h1>PetShop Amigo Fiel</h1>
 
-<nav>
-<a href="#inicio">Início</a> |
-<a href="#produtos">Produtos</a> |
-<a href="#servicos">Serviços</a> |
-<a href="#contato">Contato</a>
-</nav>
+        <nav>
+            <a href="#inicio">Início</a> |
+            <a href="#produtos">Produtos</a> |
+            <a href="#servicos">Serviços</a> |
+            <a href="#agendamento">Agendamento</a> |
+            <a href="#contato">Contato</a>
+        </nav>
 
-<hr>
+        <hr>
 
-</header>
+    </header>
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
 
-<main>
+        <div class="carousel-inner">
 
-<section id="inicio">
+            <div class="carousel-item active">
+                <img src="images/cachorro-feliz.jpg" class="d-block w-100" alt="Cachorro feliz">
+            </div>
 
-<h2>Bem-vindo ao PetShop Amigo Fiel</h2>
+            <div class="carousel-item">
+                <img src="images/gato-brincando.jpg" class="d-block w-100" alt="Gato brincando">
+            </div>
 
-<p>
-No PetShop Amigo Fiel você encontra produtos e serviços de qualidade para cuidar do seu animal
-de estimação. Oferecemos acessórios, rações, produtos de higiene e serviços profissionais
-de banho e tosa para garantir o bem-estar do seu pet.
-</p>
+            <div class="carousel-item">
+                <img src="images/cachorro-tomando-banho.jpg" class="d-block w-100" alt="Cachorro tomando banho">
+            </div>
 
-</section>
+        </div>
 
-<hr>
+        <button class="carousel-control carousel-control-prev" type="button" data-bs-target="#carouselExample"
+            data-bs-slide="prev">
+            <span class="carousel-control carousel-control-prev-icon"></span>
+        </button>
 
-<section id="produtos">
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
 
-<h2>Produtos</h2>
+    </div>
 
-<section>
+    <main>
 
-<h3>Acessórios</h3>
+        <section id="inicio">
 
-<article>
+            <h2>Bem-vindo ao PetShop Amigo Fiel</h2>
 
-<h4>Roupa para Cachorro</h4>
+            <p>
+                No PetShop Amigo Fiel você encontra produtos e serviços de qualidade para cuidar do seu animal
+                de estimação. Oferecemos acessórios, rações, produtos de higiene e serviços profissionais
+                de banho e tosa para garantir o bem-estar do seu pet.
+            </p>
 
-<figure>
-<img src="images/roupa-cachorro.jpg" alt="Roupa azul para cachorro">
-<figcaption>Roupa confortável para cães.</figcaption>
-</figure>
+        </section>
 
-<p>Roupa ideal para proteger seu cachorro do frio.</p>
-<p>Valor: R$ 39,90</p>
+        <hr>
 
-</article>
+        <section id="produtos">
 
-<article>
+            <h2>Produtos</h2>
+            <h3>Acessórios</h3>
+            <section>
 
-<h4>Brinquedo Mordedor</h4>
 
-<figure>
-<img src="images/brinquedo-mordedor.jpg" alt="Brinquedo mordedor para cachorro">
-<figcaption>Brinquedo resistente para pets.</figcaption>
-</figure>
+                <article>
 
-<p>Brinquedo durável ideal para entretenimento do seu pet.</p>
-<p>Valor: R$ 24,90</p>
+                    <h4>Roupa para Cachorro</h4>
 
-</article>
+                    <figure>
+                        <img src="images/roupa-cachorro.jpg" alt="Roupa azul para cachorro">
+                        <figcaption>Roupa confortável para cães.</figcaption>
+                    </figure>
 
-</section>
+                    <p>Roupa ideal para proteger seu cachorro do frio.</p>
+                    <p>Valor: R$ 39,90</p>
 
-<hr>
+                </article>
 
-<section>
+                <article>
 
-<h3>Rações Não Perecíveis</h3>
+                    <h4>Brinquedo Mordedor</h4>
 
-<article>
+                    <figure>
+                        <img src="images/brinquedo-mordedor.jpg" alt="Brinquedo mordedor para cachorro">
+                        <figcaption>Brinquedo resistente para pets.</figcaption>
+                    </figure>
 
-<h4>Ração Premium para Cães</h4>
+                    <p>Brinquedo durável ideal para entretenimento do seu pet.</p>
+                    <p>Valor: R$ 24,90</p>
 
-<figure>
-<img src="images/racao-caes.jpg" alt="Pacote de ração premium para cães">
-<figcaption>Ração premium para cães adultos.</figcaption>
-</figure>
+                </article>
 
-<p>Ração nutritiva e balanceada para cães adultos.</p>
-<p>Valor: R$ 89,90</p>
+            </section>
 
-</article>
+            <hr>
+            <h3>Rações Não Perecíveis</h3>
+            <section>
 
-<article>
 
-<h4>Ração para Gatos</h4>
 
-<figure>
-<img src="images/racao-gatos.jpg" alt="Pacote de ração para gatos">
-<figcaption>Ração balanceada para gatos.</figcaption>
-</figure>
+                <article>
 
-<p>Ração rica em vitaminas e nutrientes essenciais para gatos.</p>
-<p>Valor: R$ 79,90</p>
+                    <h4>Ração Premium para Cães</h4>
 
-</article>
+                    <figure>
+                        <img src="images/racao-caes.jpg" alt="Pacote de ração premium para cães">
+                        <figcaption>Ração premium para cães adultos.</figcaption>
+                    </figure>
 
-</section>
+                    <p>Ração nutritiva e balanceada para cães adultos.</p>
+                    <p>Valor: R$ 89,90</p>
 
-<hr>
+                </article>
 
-<section>
+                <article>
+                    <h4>Ração para Gatos</h4>
+                    <figure>
+                        <img src="images/racao-gatos.jpg" alt="Pacote de ração para gatos">
+                        <figcaption>Ração balanceada para gatos.</figcaption>
+                    </figure>
+                    <p>Ração rica em vitaminas e nutrientes essenciais para gatos.</p>
+                    <p>Valor: R$ 79,90</p>
+                </article>
 
-<h3>Produtos de Higiene e Limpeza</h3>
+            </section>
 
-<article>
+            <hr>
 
-<h4>Tapete Higiênico</h4>
+            <h3>Produtos de Higiene e Limpeza</h3>
+            <section>
 
-<figure>
-<img src="images/tapete-higienico.jpg" alt="Tapete higiênico para cachorro">
-<figcaption>Tapete higiênico absorvente.</figcaption>
-</figure>
 
-<p>Tapete absorvente ideal para treinamento de filhotes.</p>
-<p>Valor: R$ 49,90</p>
 
-</article>
+                <article>
 
-<article>
+                    <h4>Tapete Higiênico</h4>
 
-<h4>Fralda para Cães</h4>
+                    <figure>
+                        <img src="images/tapete-higienico.jpg" alt="Tapete higiênico para cachorro">
+                        <figcaption>Tapete higiênico absorvente.</figcaption>
+                    </figure>
 
-<figure>
-<img src="images/fralda-cachorro.jpg" alt="Fralda descartável para cachorro">
-<figcaption>Fralda descartável para cães.</figcaption>
-</figure>
+                    <p>Tapete absorvente ideal para treinamento de filhotes.</p>
+                    <p>Valor: R$ 49,90</p>
 
-<p>Fralda confortável e prática para higiene do seu pet.</p>
-<p>Valor: R$ 29,90</p>
+                </article>
 
-</article>
+                <article>
 
-</section>
+                    <h4>Fralda para Cães</h4>
 
-</section>
+                    <figure>
+                        <img src="images/fralda-cachorro.jpg" alt="Fralda descartável para cachorro">
+                        <figcaption>Fralda descartável para cães.</figcaption>
+                    </figure>
 
-<hr>
+                    <p>Fralda confortável e prática para higiene do seu pet.</p>
+                    <p>Valor: R$ 29,90</p>
 
-<section id="servicos">
+                </article>
 
-<h2>Serviços</h2>
+            </section>
 
-<article>
+        </section>
 
-<h3>Banho</h3>
+        <hr>
 
-<p>
-Serviço completo de banho para manter o pet limpo e cheiroso.
-</p>
+        <section id="servicos">
 
-<p>Valor: R$ 40,00</p>
+            <h2>Serviços</h2>
 
-</article>
+            <article>
 
-<article>
+                <h3>Banho</h3>
 
-<h3>Banho com Tele-busca</h3>
+                <p>
+                    Serviço completo de banho para manter o pet limpo e cheiroso.
+                </p>
 
-<p>
-Inclui o transporte do pet até o petshop para realizar o banho e o retorno seguro para casa.
-</p>
+                <p>Valor: R$ 40,00</p>
 
-<p>Valor: R$ 55,00</p>
+            </article>
 
-</article>
+            <article>
 
-<article>
+                <h3>Banho com Tele-busca</h3>
 
-<h3>Tosa</h3>
+                <p>
+                    Inclui o transporte do pet até o petshop para realizar o banho e o retorno seguro para casa.
+                </p>
 
-<p>
-Serviço de tosa profissional para manter a pelagem do pet saudável e bem cuidada.
-</p>
+                <p>Valor: R$ 55,00</p>
 
-<p>Valor: R$ 35,00</p>
+            </article>
 
-</article>
+            <article>
 
-<article>
+                <h3>Tosa</h3>
 
-<h3>Tosa com Tele-busca</h3>
+                <p>
+                    Serviço de tosa profissional para manter a pelagem do pet saudável e bem cuidada.
+                </p>
 
-<p>
-Inclui transporte do pet até o petshop para realizar a tosa e retorno seguro ao lar.
-</p>
+                <p>Valor: R$ 35,00</p>
 
-<p>Valor: R$ 50,00</p>
+            </article>
 
-</article>
+            <article>
 
-</section>
+                <h3>Tosa com Tele-busca</h3>
 
-</main>
+                <p>
+                    Inclui transporte do pet até o petshop para realizar a tosa e retorno seguro ao lar.
+                </p>
 
-<footer id="contato">
+                <p>Valor: R$ 50,00</p>
 
-<hr>
+            </article>
 
-<p>Autor: Miguel Ribeiro Alves Barbosa</p>
-<p>Email: contato@petshopamigofiel.com</p>
+        </section>
 
-<nav>
-<a href="#inicio">Início</a> |
-<a href="#produtos">Produtos</a> |
-<a href="#servicos">Serviços</a> |
-<a href="#contato">Contato</a>
-</nav>
+        <section id="agendamento">
 
-<p>2026 - Projeto acadêmico</p>
+            <h2>Agendamento de Serviços</h2>
 
-</footer>
+            <form id="formAgendamento" novalidate>
+                <div class="dados-do-cliente">
+                    <h3>Dados do Cliente</h3>
 
+                    <label>Nome:</label>
+                    <input type="text" placeholder="Digite seu nome" required>
+
+                    <label>CPF:</label>
+                    <input type="text" placeholder="Digite seu CPF" required>
+
+                    <label>Email:</label>
+                    <input type="email" placeholder="Digite seu email" required>
+
+                    <label>Telefone:</label>
+                    <input type="tel" placeholder="Digite seu telefone" required>
+
+                    <label>Endereço:</label>
+                    <input type="text" placeholder="Digite seu endereço" required>
+
+                    <div class="sexo">
+                        <label>Sexo:</label>
+                        <input type="radio" name="sexo"> Masculino
+                        <input type="radio" name="sexo"> Feminino
+                        <input type="radio" name="sexo"> Outro
+                    </div>
+                </div>
+                <div class="dados-do-pet">
+
+                    <h3>Dados do Pet</h3>
+
+                    <label>Nome do Pet:</label>
+                    <input type="text" placeholder="Digite o nome do seu pet" required>
+
+                    <label>Raça:</label>
+                    <input type="text" placeholder="Digite a raça do seu pet" required>
+
+                    <label>Idade(em anos):</label>
+                    <input type="number" placeholder="Digite a idade do seu pet" required>
+
+                </div>
+                <div class="agendamento-servico">
+                    <h3>Serviço</h3>
+
+                    <input type="radio" name="servico" required> Banho
+                    <input type="radio" name="servico" required> Tosa
+                    <input type="radio" name="servico" required> Banho e Tosa
+
+                </div>
+                <div class="agendamento-metodo">
+                    <h3>Método</h3>
+
+                    <input type="radio" name="metodo" required> Tele-busca
+                    <input type="radio" name="metodo" required> Levar ao local
+
+                </div>
+                <div class="agendamento-data-hora">
+                    <h3>Agendamento</h3>
+
+                    <label>Data:</label>
+                    <input type="date" required>
+
+                    <label>Hora:</label>
+                    <input type="time" required>
+
+                </div>
+
+                <br><br>
+
+                <button type="submit">Agendar</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer id="contato">
+
+        <hr>
+
+        <p>Autor: Miguel Ribeiro Alves Barbosa</p>
+        <p>Email: contato@petshopamigofiel.com</p>
+
+        <nav>
+            <a href="#inicio">Início</a> |
+            <a href="#produtos">Produtos</a> |
+            <a href="#servicos">Serviços</a> |
+            <a href="#agendamento">Agendamento</a> |
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <p>2026 - Projeto acadêmico</p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>
